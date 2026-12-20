@@ -15,7 +15,7 @@
 [![PyPI](https://img.shields.io/pypi/v/metadata-scrubber?color=3775A9&logo=pypi&logoColor=white)](https://pypi.org/project/metadata-scrubber/)
    
 > Privacy-focused CLI that strips sensitive metadata from images, PDFs, and Office documents
-
+    
 *This is a quick overview — security theory, architecture, and full walkthroughs are in the [learn modules](#learn).*      
 
 **[Screenshots & demo →](DEMO.md)**
